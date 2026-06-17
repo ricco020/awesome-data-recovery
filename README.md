@@ -2,8 +2,8 @@
 
 > A curated list of high-quality data recovery tools, guides, and resources — for Windows, macOS, Linux, mobile, RAID, SSD, and ransomware scenarios.
 
-Maintained by editors who actively test data recovery in 2026.
-Companion editorial site: **[Save My Disk](https://www.save-my-disk.com/)** — independent reviews and benchmarks.
+A curated, regularly updated list of data recovery tools and resources.
+Companion editorial site: **[Save My Disk](https://www.save-my-disk.com/)** — independent reviews and guides.
 
 ## Contents
 
@@ -92,10 +92,7 @@ Companion editorial site: **[Save My Disk](https://www.save-my-disk.com/)** — 
 ## Specialized guides
 
 Independent editorial content (open-access):
-- [Best data recovery software 2026 — benchmark](https://www.save-my-disk.com/en/best-data-recovery-software-2026)
-- [Recover deleted files Windows 10/11](https://www.save-my-disk.com/en/recover-deleted-files-windows-10-11)
-- [Data recovery software benchmark (FR)](https://www.save-my-disk.com/fr/benchmark-logiciels-recuperation-donnees-2026)
-- Methodology + 160-session study: [DOI 10.5281/zenodo.20507434](https://doi.org/10.5281/zenodo.20507434)
+- [TestDisk vs PhotoRec — full comparison guide](https://www.save-my-disk.com/en/blog/testdisk-vs-photorec-guide-2026)
 
 ## Communities
 
