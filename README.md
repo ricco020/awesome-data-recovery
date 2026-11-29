@@ -35,6 +35,7 @@ Companion editorial site: **[Save My Disk](https://www.save-my-disk.com/)** — 
 - [The Sleuth Kit (TSK)](https://www.sleuthkit.org/sleuthkit/) — Forensic toolkit (mmls, fls, icat).
 - [Autopsy](https://www.sleuthkit.org/autopsy/) — GUI front-end for TSK with case management.
 - [Safecopy](https://safecopy.sourceforge.net/) — Robust copying of damaged data.
+- [FileCat](https://github.com/benny-cz/FileCat) — File manager with read-only NTFS, FAT and exFAT deleted-file recovery on supported drives and disk images (Windows 11 x64 stable; Ubuntu and macOS previews).
 
 ## Commercial software
 
